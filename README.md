@@ -19,13 +19,13 @@ I'm an **AI Developer & Automation Specialist** passionate about building intell
 
 Currently, I'm building a full-stack AI-powered web application using **RAG architecture**, combining the power of **Gemini API**, **Vector Databases**, and modern backend/frontend frameworks.
 
-> 💡 *I use Google Cloud's AI ecosystem and Claude CLI inside Google Cloud IDE to write, debug, and ship production-quality code faster.*
+> 💡 *I use **Firebase Studio** (Google's cloud IDE, formerly Project IDX) with **Claude CLI** to write, debug, and ship production-quality code up to **90% faster** — entirely in the browser.*
 
 ---
 
 ## 🔭 Current Project
 
-> **🔒 Private — Full-Stack AI Web Application**
+> **🔒 Private — Full-Stack AI Web Application** *(at AIAlosakar)*
 
 A production-grade intelligent web application built with:
 
@@ -58,7 +58,7 @@ A production-grade intelligent web application built with:
 ![Vector DB](https://img.shields.io/badge/Vector_Database-6C3483?style=flat-square&logo=pinecone&logoColor=white)
 
 ### Dev Tools
-![Google Cloud IDE](https://img.shields.io/badge/Google_Cloud_IDE-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Firebase Studio](https://img.shields.io/badge/Firebase_Studio_(Project_IDX)-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 ![Claude CLI](https://img.shields.io/badge/Claude_CLI-D97757?style=flat-square&logo=anthropic&logoColor=white)
 
 ---
